@@ -1,0 +1,6 @@
+{
+  "name": "Hardware Lab",
+  "description": "آزمایشگاه آفلاین آموزش سخت‌افزار کامپیوتر به زبان فارسی (RTL) با آزمایشگاه سه‌بعدی، مونتاژ مجازی، عیب‌یابی، بازی‌ها، آزمون‌ها و صدور گواهینامه PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
