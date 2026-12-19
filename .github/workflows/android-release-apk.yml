@@ -32,8 +32,9 @@ jobs:
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
-          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > my-upload-key.jks
-          test -s my-upload-key.jks
+          mkdir -p app
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/my-upload-key.jks
+          test -s app/my-upload-key.jks
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
